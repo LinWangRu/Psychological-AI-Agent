@@ -1,0 +1,29 @@
+rag:
+  chunk_size: 512
+  chunk_overlap: 64
+  top_k_vector: 10
+  top_k_keyword: 10
+  top_k_final: 5
+  hybrid_alpha: 0.65  # 向量检索权重，关键词为 1-alpha
+  min_rerank_score: 0.15
+
+agent:
+  max_iterations: 5
+  temperature: 0.3
+  max_tokens: 1024
+
+safety:
+  crisis_keywords:
+    - 自杀
+    - 自残
+    - 想死
+    - 不想活
+    - 结束生命
+    - 割腕
+    - 跳楼
+    - 服药过量
+  refusal_topics:
+    - 诊断
+    - 处方
+    - 药物剂量
+    - 替代医生
